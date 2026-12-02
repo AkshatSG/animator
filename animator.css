@@ -247,3 +247,5 @@ html, body { width: 100%; height: 100%; overflow: hidden; }
   word-break: break-word;
 }
 .error-label { color: #ff5370; font-weight: bold; }
+.control-value.short { min-width: 1.5em; }
+.control input[type="checkbox"] { accent-color: #8a8aca; }
