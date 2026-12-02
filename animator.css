@@ -308,3 +308,4 @@ html, body { width: 100%; height: 100%; overflow: hidden; }
 .banner-title { font-family: Georgia, serif; font-size: 24px; color: #ffe9a8; }
 .banner.won { border-color: #c3e88d; }
 .banner.lost { border-color: #ff5370; }
+.hud-score { color: #7df9ff; font-weight: bold; }
